@@ -1,10 +1,7 @@
 /* FlashCard Pro PWA cache: generated during build:web. */
-const CACHE = "flashcard-pro-pages-v2";
+const CACHE = "flashcard-pro-pages-v3";
 const PRECACHE = [
   "./",
-  "./.gitkeep",
-  "./__manus__/debug-collector.js",
-  "./__manus__/version.json",
   "./assets/index-Bw-CuEdr.js",
   "./assets/index-CP3pq35J.css",
   "./assets/web-D3ZdhuH3.js",
