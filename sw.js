@@ -1,9 +1,8 @@
 /* FlashCard Pro PWA cache: generated during build:web. */
-const CACHE = "flashcard-pro-pages-v1";
+const CACHE = "flashcard-pro-pages-v2";
 const PRECACHE = [
   "./",
   "./.gitkeep",
-  "./PWA.md",
   "./__manus__/debug-collector.js",
   "./__manus__/version.json",
   "./assets/index-Bw-CuEdr.js",
@@ -89,5 +88,5 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
     if (response.ok) caches.open(CACHE).then((cache) => cache.put(event.request, response.clone()));
     return response;
-  }))));
+  })));
 });
